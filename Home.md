@@ -1,4 +1,4 @@
-Welcome to the PennyWise wiki!
+# Welcome to the PennyWise wiki!
 
 PennyWise is a finance-oriented project designed to help you track your expenses and generate spending statistics, allowing you to optimize your expenses
 
